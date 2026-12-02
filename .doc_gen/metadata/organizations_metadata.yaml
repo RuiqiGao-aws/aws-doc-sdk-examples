@@ -266,3 +266,20 @@ organizations_ListOrganizationalUnitsForParent:
                 - Organizations.dotnetv3.ListOrganizationalUnitsForParentExample
   services:
     organizations: {ListOrganizationalUnitsForParent}
+organizations_Hello:
+  title: Hello &AO;
+  title_abbrev: Hello &AO;
+  synopsis: get started using &AO;.
+  category: Hello
+  languages:
+    Java:
+      versions:
+        - sdk_version: 2
+          github: javav2/example_code/organizations
+          sdkguide:
+          excerpts:
+            - description:
+              snippet_tags:
+                - organizations.java2.hello.main
+  services:
+    organizations: {ListAccounts}
