@@ -1,0 +1,163 @@
+cognito-user-pools_Hello:
+  title: Hello &CognitoUserPools;
+  title_abbrev: Hello &CognitoUserPools;
+  synopsis: get started using &CognitoUserPools;.
+  category: Hello
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/cognito-user-pools/acr_amr_scenario
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.Hello
+  services:
+    cognito-user-pools: {ListUserPools}
+cognito-user-pools_Scenario_ACR_AMR:
+  title: ACR and AMR claims scenario for &CognitoUserPools; using &AWS; SDK
+  title_abbrev: ACR and AMR claims scenario
+  synopsis_list:
+    - Create a user pool with optional MFA and TOTP enabled.
+    - Create an app client with authentication flows for password and MFA.
+    - Register and confirm a test user.
+    - Authenticate with password only and inspect ACR/AMR claims.
+    - Set up TOTP MFA for the user.
+    - Perform step-up authentication with MFA and compare enhanced ACR/AMR claims.
+    - Verify user profile with MFA active.
+    - Clean up all created resources.
+  category: Basics
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/cognito-user-pools/acr_amr_scenario
+          excerpts:
+            - description: Run an interactive scenario demonstrating ACR/AMR claims.
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.CognitoAcrAmrScenario
+            - description: Create a wrapper class for Amazon Cognito ACR/AMR operations.
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.CognitoAcrAmrWrapper.decl
+  services:
+    cognito-user-pools: {CreateUserPool, CreateUserPoolClient, SignUp, AdminConfirmSignUp, InitiateAuth, AssociateSoftwareToken, VerifySoftwareToken, SetUserMFAPreference, RespondToAuthChallenge, GetUser, AdminDeleteUser, DeleteUserPoolClient, DeleteUserPool}
+cognito-user-pools_CreateUserPool:
+  title: Create a &CognitoUserPools; user pool using an &AWS; SDK
+  title_abbrev: Create a user pool
+  synopsis: create an &CognitoUserPools; user pool.
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/cognito-user-pools/acr_amr_scenario
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.CreateUserPool
+  services:
+    cognito-user-pools: {CreateUserPool}
+cognito-user-pools_CreateUserPoolClient:
+  title: Create an &CognitoUserPools; user pool client using an &AWS; SDK
+  title_abbrev: Create a user pool client
+  synopsis: create an &CognitoUserPools; user pool client.
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/cognito-user-pools/acr_amr_scenario
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.CreateUserPoolClient
+  services:
+    cognito-user-pools: {CreateUserPoolClient}
+cognito-user-pools_AdminConfirmSignUp:
+  title: Confirm a user sign-up with &CognitoUserPools; admin using an &AWS; SDK
+  title_abbrev: Admin confirm sign-up
+  synopsis: administratively confirm a user sign-up with &CognitoUserPools;.
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/cognito-user-pools/acr_amr_scenario
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.AdminConfirmSignUp
+  services:
+    cognito-user-pools: {AdminConfirmSignUp}
+cognito-user-pools_SetUserMFAPreference:
+  title: Set user MFA preference in &CognitoUserPools; using an &AWS; SDK
+  title_abbrev: Set user MFA preference
+  synopsis: set a user's MFA preference in &CognitoUserPools;.
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/cognito-user-pools/acr_amr_scenario
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.SetUserMFAPreference
+  services:
+    cognito-user-pools: {SetUserMFAPreference}
+cognito-user-pools_GetUser:
+  title: Get a user profile from &CognitoUserPools; using an &AWS; SDK
+  title_abbrev: Get user
+  synopsis: get user profile information from &CognitoUserPools;.
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/cognito-user-pools/acr_amr_scenario
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.GetUser
+  services:
+    cognito-user-pools: {GetUser}
+cognito-user-pools_AdminDeleteUser:
+  title: Delete a user from &CognitoUserPools; using an &AWS; SDK
+  title_abbrev: Admin delete user
+  synopsis: administratively delete a user from &CognitoUserPools;.
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/cognito-user-pools/acr_amr_scenario
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.AdminDeleteUser
+  services:
+    cognito-user-pools: {AdminDeleteUser}
+cognito-user-pools_DeleteUserPoolClient:
+  title: Delete an &CognitoUserPools; user pool client using an &AWS; SDK
+  title_abbrev: Delete a user pool client
+  synopsis: delete an &CognitoUserPools; user pool client.
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/cognito-user-pools/acr_amr_scenario
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.DeleteUserPoolClient
+  services:
+    cognito-user-pools: {DeleteUserPoolClient}
+cognito-user-pools_DeleteUserPool:
+  title: Delete an &CognitoUserPools; user pool using an &AWS; SDK
+  title_abbrev: Delete a user pool
+  synopsis: delete an &CognitoUserPools; user pool.
+  languages:
+    Python:
+      versions:
+        - sdk_version: 3
+          github: python/example_code/cognito-user-pools/acr_amr_scenario
+          excerpts:
+            - description:
+              snippet_tags:
+                - python.example_code.cognito-identity-provider.DeleteUserPool
+  services:
+    cognito-user-pools: {DeleteUserPool}
